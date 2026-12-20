@@ -417,7 +417,7 @@
       .cover { min-height: 820px; padding: 18px; }
       .envelope-scene { height: 780px; }
       .letter {
-        top: 6%;
+        top: 8%;
         width: calc(100% - 30px);
         height: 88%;
         padding: 48px 14px 74px;
@@ -437,36 +437,44 @@
       }
       .wedding-car-left {
         left: 0;
-        top: 40%;
+        top: 42%;
         width: min(29%, 108px);
       }
       .wedding-car-right {
         right: 0;
-        top: 42.5%;
+        top: 44.5%;
       }
       .cover-decoration { top: auto; bottom: auto; }
-      .cover-rings { top: 25%; left: 13%; width: min(20%, 70px); }
-      .cover-bouquet { top: 18%; right: 8%; width: min(20%, 70px); }
+      .cover-rings { top: 27%; left: 13%; width: min(20%, 70px); }
+      .cover-bouquet { top: 20%; right: 8%; width: min(20%, 70px); }
       .countdown-label { font-size: .5rem; letter-spacing: .04em; }
-      .seal { top: 77%; width: 62px; height: 62px; font-size: .9rem; }
+      .seal { top: 83%; width: 62px; height: 62px; font-size: .9rem; }
       .details { grid-template-columns: 1fr; }
       .invitation { padding: 24px 18px 72px; }
-      .section-label { margin-bottom: 8px; }
-      h2 { margin-bottom: 12px; }
+      .section-label { margin-bottom: 18px; }
+      h2 { margin-bottom: 20px; }
       .intro { margin: 0 auto 20px; line-height: 1.5; }
-      .intro p { margin-bottom: .75em; }
+      .intro p { margin-bottom: 1em; }
       .intro p:last-child { margin-bottom: 0; }
       .details { margin-bottom: 36px; }
       .detail { padding: 18px 12px; }
       .cover::before, .cover::after { width: 60vw; }
     }
 
-    @media (max-width: 380px) {
-      .letter { top: 4%; }
+    @media (max-width: 389px) {
+      .letter { top: 6%; }
       .wedding-car-left { top: 40%; }
-      .wedding-car-right { top: 42.3%; }
-      .cover-rings { top: 23%; left: 12%; width: min(18%, 52px); }
-      .cover-bouquet { top: 16%; right: 5%; width: min(15%, 44px); }
+      .wedding-car-right { top: 42.5%; }
+      .cover-rings { top: 25%; }
+      .cover-bouquet { top: 18%; }
+    }
+
+    @media (max-width: 380px) {
+      .letter { top: 5%; }
+      .wedding-car-left { top: 39%; }
+      .wedding-car-right { top: 41.5%; }
+      .cover-rings { top: 24%; left: 12%; width: min(18%, 52px); }
+      .cover-bouquet { top: 17%; right: 5%; width: min(15%, 44px); }
     }
 
     @media (max-width: 360px) {
