@@ -412,7 +412,7 @@
       .envelope-scene { height: 780px; }
       .letter {
         width: calc(100% - 30px);
-        height: 66%;
+        height: 84%;
         padding: 48px 14px 74px;
       }
       .envelope-flap { left: 0; right: 0; bottom: 24%; height: 48%; }
@@ -421,19 +421,19 @@
       .wedding-car {
         top: auto;
         bottom: auto;
-        width: min(18%, 64px);
+        width: min(22%, 78px);
       }
       .wedding-car-left {
         left: 0;
-        top: 31.5%;
+        top: 34%;
       }
       .wedding-car-right {
         right: 0;
-        top: 32.5%;
+        top: 35%;
       }
       .cover-decoration { top: auto; bottom: auto; }
-      .cover-rings { top: 19%; left: 13%; width: min(18%, 62px); }
-      .cover-bouquet { top: 8%; right: 4%; width: min(18%, 64px); }
+      .cover-rings { top: 17%; left: 13%; width: min(20%, 70px); }
+      .cover-bouquet { top: 10%; right: 4%; width: min(20%, 70px); }
       .countdown-label { font-size: .5rem; letter-spacing: .04em; }
       .seal { width: 62px; height: 62px; font-size: .9rem; }
       .details { grid-template-columns: 1fr; }
@@ -441,7 +441,11 @@
     }
 
     @media (max-width: 360px) {
-      .cover-bouquet { right: 5%; width: min(15%, 44px); }
+      .wedding-car { width: min(17%, 50px); }
+      .wedding-car-left { top: 36%; }
+      .wedding-car-right { top: 37%; }
+      .cover-rings { left: 12%; width: min(18%, 52px); }
+      .cover-bouquet { top: 10%; right: 5%; width: min(15%, 44px); }
       .countdown { gap: 3px; }
       .countdown-unit { padding: 10px 1px; }
     }
